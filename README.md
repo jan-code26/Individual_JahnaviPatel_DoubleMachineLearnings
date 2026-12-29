@@ -26,7 +26,7 @@ This project demonstrates how Double Machine Learning (DML) estimates causal eff
 ## Repository Structure
 
 ```
-Individual_JainamPatel_DoubleMachineLearning/
+Individual_JahnaviPatel_DoubleMachineLearnings/
 ├── Causality_Notebook.ipynb          # Main Jupyter notebook (fully executable)
 ├── Example1_Churn/
 │   ├── Customer-Churn-Records.csv    # Bank customer dataset (10,000 customers)
